@@ -1,0 +1,16 @@
+[project]
+name = "tool-permission-lab"
+version = "0.1.0"
+description = "Least-privilege tool permissions for LLM agents: taint-tracked argument policy, dry-run diff, append-only audit log."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest==8.3.3"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["."]
